@@ -167,6 +167,13 @@ hero:
       </div>
       <p class="lv-desc">96 课经典背诵教材：课文 · 生词 · 参考译文</p>
     </a>
+    <a class="level-card" href="/speak_english/雅思写作与口语/00_总览.html">
+      <div class="level-card-top">
+        <span class="lv-badge lv-vocab">雅思</span>
+        <span class="lv-name">雅思写作与口语</span>
+      </div>
+      <p class="lv-desc">50 大话题 · Task 2 范文 + Part 2/3 口语素材 · 冲分 7.5–8.5</p>
+    </a>
   </div>
 </div>
 
