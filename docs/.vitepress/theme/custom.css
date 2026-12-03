@@ -6,15 +6,8 @@
   --vp-c-brand-soft: rgba(14, 116, 144, 0.12);
 }
 
-.dark {
-  --vp-c-brand-1: #22d3ee;
-  --vp-c-brand-2: #67e8f9;
-  --vp-c-brand-3: #155e75;
-  --vp-c-brand-soft: rgba(34, 211, 238, 0.16);
-}
-
-/* 主题标题（# h1）：VitePress 默认 h1 无 margin，导致主题紧贴上一个小节内容。
-   统一补上间距与分隔线，与小章节（## h2）风格一致。 */
+/* ===== 主题标题（# h1）：VitePress 默认 h1 无 margin，导致主题紧贴上一个小节内容。
+   统一补上间距与分隔线，与小章节（## h2）风格一致。 ===== */
 .vp-doc h1 {
   margin: 56px 0 16px;
   border-top: 1px solid var(--vp-c-divider);
@@ -34,6 +27,7 @@
   margin: 0 auto;
 }
 
+/* 标题栏分组标题 */
 .group-title {
   display: flex;
   align-items: baseline;
@@ -53,12 +47,14 @@
   background: var(--vp-c-brand-1);
 }
 
+/* 标题栏子标题 */
 .group-sub {
   font-size: 13px;
   font-weight: 500;
   color: var(--vp-c-text-3);
 }
 
+/* 卡片网格布局 */
 .level-grid {
   display: grid;
   grid-template-columns: repeat(3, 1fr);
@@ -66,6 +62,7 @@
   margin: 0 0 8px;
 }
 
+/* 响应式调整 */
 @media (max-width: 960px) {
   .level-grid { grid-template-columns: repeat(2, 1fr); }
 }
@@ -74,6 +71,7 @@
   .level-grid { grid-template-columns: 1fr; }
 }
 
+/* 卡片样式 */
 .level-card {
   display: block;
   padding: 20px;
@@ -84,13 +82,6 @@
   text-decoration: none;
   transition: border-color 0.25s, transform 0.25s, box-shadow 0.25s;
   box-shadow: 0 1px 3px rgba(0, 0, 0, 0.05);
-}
-
-/* 覆盖 VitePress 正文链接默认下划线：卡片整体是链接，任何状态都不应出现下划线 */
-.vp-doc a.level-card,
-.vp-doc a.level-card:hover,
-.vp-doc a.level-card:focus {
-  text-decoration: none;
 }
 
 .level-card:hover {
@@ -107,6 +98,7 @@
   margin-bottom: 10px;
 }
 
+/* 文本元素样式 */
 .lv-name {
   order: 1;
   font-size: 16px;
@@ -138,6 +130,7 @@
   white-space: nowrap;
 }
 
+/* 课程标签样式 */
 .lv-a1 { color: #16a34a; background: rgba(22, 163, 74, 0.15); }
 .lv-a2 { color: #2563eb; background: rgba(37, 99, 235, 0.15); }
 .lv-b1 { color: #d97706; background: rgba(217, 119, 6, 0.15); }
@@ -168,3 +161,73 @@
 .vp-doc li + li {
   margin-top: 4px;
 }
+
+/* ===== 新增：字体大小控件样式 ===== */
+.font-size-control {
+  display: flex;
+  align-items: center;
+  gap: 4px;
+  font-family: var(--vp-font-family);
+  margin: 8px 0;
+}
+
+.font-size-btn {
+  width: 28px;
+  height: 28px;
+  border-radius: 6px;
+  border: 1px solid var(--vp-c-divider);
+  background: var(--vp-c-bg);
+  color: var(--vp-c-text-1);
+  cursor: pointer;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 14px;
+  transition: all 0.2s;
+  user-select: none;
+}
+
+.font-size-btn:hover {
+  background: var(--vp-c-brand-1);
+  color: white;
+  border-color: var(--vp-c-brand-1);
+}
+
+.font-size-btn:focus-visible {
+  outline: 2px solid var(--vp-c-brand-1);
+  outline-offset: 2px;
+}
+
+.font-size-value {
+  min-width: 24px;
+  text-align: center;
+  font-weight: 500;
+  color: var(--vp-c-text-2);
+}
+
+.font-size-control.dark .font-size-value {
+  color: var(--vp-c-text-2);
+}
+
+@media (max-width: 640px) {
+  .font-size-control { display: none; }
+}
+
+/* ===== 全局字体大小控制 ===== */
+:root {
+  --base-font-size: 16px;
+}
+
+body {
+  font-size: var(--base-font-size);
+}
+
+body[data-font-size="16"] { --base-font-size: 16px; }
+body[data-font-size="17"] { --base-font-size: 17px; }
+body[data-font-size="18"] { --base-font-size: 18px; }
+body[data-font-size="19"] { --base-font-size: 19px; }
+body[data-font-size="20"] { --base-font-size: 20px; }
+body[data-font-size="21"] { --base-font-size: 21px; }
+body[data-font-size="22"] { --base-font-size: 22px; }
+body[data-font-size="23"] { --base-font-size: 23px; }
+body[data-font-size="24"] { --base-font-size: 24px; }
