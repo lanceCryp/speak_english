@@ -113,6 +113,10 @@
   line-height: 1.6;
   color: var(--vp-c-text-2);
 }
+.level-group .level-card {
+    text-decoration:none;
+}
+
 
 .lv-badge {
   order: 2;
