@@ -298,7 +298,7 @@
 - They are teachers.
 - We're not Spanish.
 - They are singers.
-- We're not teachers. We're singles.
+- We're not teachers. We're singers.
 - We're not British. We're American.
 - No, we're not American. We're Spanish.
 

@@ -48,7 +48,7 @@
 ## 语法重点
 
 - This is my phone.
-- Those are good.
+- Those are goods.
 - This is my book.
 - Those are your cookies.
 - That is cute.
@@ -182,7 +182,7 @@
 - Great uncle.
 - Great aunt.
 - Great grandparents.
-- You're great aunt.
+- Your great aunt.
 - Your great uncle.
 - His great uncle.
 - Her great grandparents.
