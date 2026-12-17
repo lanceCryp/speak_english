@@ -351,6 +351,13 @@ export default defineConfig({
         ]
       },
       {
+        text: '学习计划',
+        collapsed: false,
+        items: [
+          { text: '90 天训练计划', link: '/90天训练计划' }
+        ]
+      },
+      {
         text: '速查手册 · 词性与表达',
         collapsed: false,
         items: [

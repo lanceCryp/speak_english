@@ -139,6 +139,13 @@ hero:
 <div class="level-group">
   <h2 class="group-title">其它<span class="group-sub">参考资料</span></h2>
   <div class="level-grid">
+    <a class="level-card" href="/speak_english/90天训练计划.html">
+      <div class="level-card-top">
+        <span class="lv-badge lv-vocab">计划</span>
+        <span class="lv-name">90 天训练计划</span>
+      </div>
+      <p class="lv-desc">12 周打卡表：每天 60 分钟的拆解、每周验收标准、三段里程碑录音</p>
+    </a>
     <a class="level-card" href="/speak_english/速查手册/词性总览.html">
       <div class="level-card-top">
         <span class="lv-badge lv-vocab">语法</span>
