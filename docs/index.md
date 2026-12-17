@@ -139,6 +139,13 @@ hero:
 <div class="level-group">
   <h2 class="group-title">其它<span class="group-sub">参考资料</span></h2>
   <div class="level-grid">
+    <a class="level-card" href="/speak_english/速查手册/词性总览.html">
+      <div class="level-card-top">
+        <span class="lv-badge lv-vocab">语法</span>
+        <span class="lv-name">速查手册</span>
+      </div>
+      <p class="lv-desc">十类词性 + 不规则动词三态 + 中式英语纠错、口语句型、发音、词根词缀、数字时间</p>
+    </a>
     <a class="level-card" href="/speak_english/难点单词.html">
       <div class="level-card-top">
         <span class="lv-badge lv-vocab">词汇</span>

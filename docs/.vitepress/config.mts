@@ -44,6 +44,7 @@ export default defineConfig({
   themeConfig: {
     nav: [
       { text: '首页', link: '/' },
+      { text: '词性大全', link: '/速查手册/词性总览' },
       { text: '生词本', link: '/难点单词' }
     ],
 
@@ -347,6 +348,38 @@ export default defineConfig({
         collapsed: false,
         items: [
           { text: '第二册 · Practice and Progress', link: '/新概念第二册' }
+        ]
+      },
+      {
+        text: '速查手册 · 词性与表达',
+        collapsed: false,
+        items: [
+          { text: '词性总览', link: '/速查手册/词性总览' },
+          { text: '名词大全', link: '/速查手册/名词大全' },
+          { text: '代词大全', link: '/速查手册/代词大全' },
+          { text: '动词大全', link: '/速查手册/动词大全' },
+          { text: '不规则动词大全', link: '/速查手册/不规则动词大全' },
+          { text: '形容词大全', link: '/速查手册/形容词大全' },
+          { text: '副词大全', link: '/速查手册/副词大全' },
+          { text: '数词大全', link: '/速查手册/数词大全' },
+          { text: '冠词大全', link: '/速查手册/冠词大全' },
+          { text: '介词大全', link: '/速查手册/介词大全' },
+          { text: '连词大全', link: '/速查手册/连词大全' },
+          { text: '感叹词大全', link: '/速查手册/感叹词大全' }
+        ]
+      },
+      {
+        text: '速查手册 · 表达与发音',
+        collapsed: false,
+        items: [
+          { text: '时态速查（12 时态）', link: '/速查手册/时态速查' },
+          { text: '短语动词', link: '/速查手册/短语动词' },
+          { text: '固定搭配', link: '/速查手册/固定搭配' },
+          { text: '中式英语纠错 100', link: '/速查手册/中式英语纠错' },
+          { text: '口语句型 100', link: '/速查手册/口语句型' },
+          { text: '发音速查', link: '/速查手册/发音速查' },
+          { text: '词根词缀 50', link: '/速查手册/词根词缀' },
+          { text: '数字与时间', link: '/速查手册/数字与时间' }
         ]
       },
       {
