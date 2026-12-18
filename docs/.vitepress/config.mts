@@ -380,6 +380,7 @@ export default defineConfig({
         collapsed: false,
         items: [
           { text: '时态速查（12 时态）', link: '/速查手册/时态速查' },
+          { text: '骨架清单（389 骨架）', link: '/速查手册/骨架清单' },
           { text: '短语动词', link: '/速查手册/短语动词' },
           { text: '固定搭配', link: '/速查手册/固定搭配' },
           { text: '中式英语纠错 100', link: '/速查手册/中式英语纠错' },
