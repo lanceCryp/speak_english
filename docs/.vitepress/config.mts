@@ -153,6 +153,16 @@ export default defineConfig({
         ]
       },
       {
+        text: '职场沟通入门 · A2',
+        collapsed: true,
+        items: [
+          { text: '1. 职场介绍', link: '/O_A2_职场沟通入门/1.职场介绍' },
+          { text: '2. 职场请求', link: '/O_A2_职场沟通入门/2.职场请求' },
+          { text: '3. 工作日程安排', link: '/O_A2_职场沟通入门/3.工作日程安排' },
+          { text: '4. 与团队达成共识', link: '/O_A2_职场沟通入门/4.与团队达成共识' }
+        ]
+      },
+      {
         text: '商务英语 · B2',
         collapsed: true,
         items: [

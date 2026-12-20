@@ -19,7 +19,7 @@
   <img src="https://img.shields.io/badge/CEFR-A1--C2-4c8bf5?style=flat-square" alt="CEFR">
   <img src="https://img.shields.io/badge/VitePress-文档站-646cff?style=flat-square&logo=vitepress" alt="VitePress">
   <img src="https://img.shields.io/badge/部署-GitHub%20Pages-2088ff?style=flat-square&logo=github" alt="GitHub Pages">
-  <img src="https://img.shields.io/badge/课程-9%20级主线%20%2F%205%20门拓展-ff7e5f?style=flat-square" alt="课程规模">
+  <img src="https://img.shields.io/badge/课程-9%20级主线%20%2F%206%20门拓展-ff7e5f?style=flat-square" alt="课程规模">
 </p>
 
 ---
@@ -64,6 +64,7 @@
 
 | 级别 | 课程 | 能力目标 |
 | --- | --- | --- |
+| A2 | 职场沟通入门 | 初入职场不慌：介绍岗位与团队、请同事帮忙、安排日程、与团队达成共识 |
 | B2 | 商务英语 | 进阶升级：像母语者一样与同事讨论、演讲展示和拿下面试 |
 | A2 | 旅游英语一 | 轻松出国游：玩转机场、酒店和旅游景点 |
 | B1 | 旅游英语二 | 解锁非凡旅行：掌握用餐、购物及与当地人交谈的实用表达 |
@@ -104,7 +105,7 @@ docs/
 ├── C1_高级/
 ├── O_A2_旅游英语A/           O_A2_旅游英语B/
 ├── O_B1_校园英语A/           O_B2_校园英语B/
-├── O_B2_商务英语/
+├── O_A2_职场沟通入门/         O_B2_商务英语/
 ├── 分级阅读/                  分级阅读-new/
 ├── 复习/
 ├── CEFR分级.md

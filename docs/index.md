@@ -98,6 +98,13 @@ hero:
 <div class="level-group">
   <h2 class="group-title">拓展课程<span class="group-sub">O_ 系列 · 场景实战</span></h2>
   <div class="level-grid">
+    <a class="level-card" href="/speak_english/O_A2_职场沟通入门/1.职场介绍.html">
+      <div class="level-card-top">
+        <span class="lv-badge lv-a2">A2</span>
+        <span class="lv-name">职场沟通入门</span>
+      </div>
+      <p class="lv-desc">初入职场不慌：介绍岗位与团队、请同事帮忙、安排日程、与团队达成共识。</p>
+    </a>
     <a class="level-card" href="/speak_english/O_B2_商务英语/1.职场术语精要.html">
       <div class="level-card-top">
         <span class="lv-badge lv-b2">B2</span>
