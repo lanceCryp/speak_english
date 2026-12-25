@@ -442,7 +442,7 @@ export default defineConfig({
     },
 
     socialLinks: [
-      { icon: 'github', link: 'https://github.com/lanceCryp/speak_english' }
+      { icon: 'github', link: 'https://github.com/vecora/speak_english' }
     ],
 
     footer: {

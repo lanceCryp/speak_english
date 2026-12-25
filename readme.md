@@ -6,7 +6,7 @@
 </p>
 
 <p align="center">
-  <a href="https://lancecryp.github.io/speak_english/">
+  <a href="https://vecora.github.io/speak_english/">
     <img src="https://img.shields.io/badge/在线阅读-立即访问-42b883?style=for-the-badge&logo=readthedocs&logoColor=white" alt="在线阅读">
   </a>
   &nbsp;
@@ -28,7 +28,7 @@
 
 完整文档已部署为在线站点，左侧分级导航、顶部全文检索，每节课包含完整学习流程。
 
-> **https://lancecryp.github.io/speak_english/**
+> **https://vecora.github.io/speak_english/**
 
 ---
 
