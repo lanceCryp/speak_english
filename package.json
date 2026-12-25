@@ -12,14 +12,14 @@
   },
   "repository": {
     "type": "git",
-    "url": "git+https://github.com/lanceCryp/speak_english.git"
+    "url": "git+https://github.com/vecora/speak_english.git"
   },
   "keywords": [],
   "type": "commonjs",
   "bugs": {
-    "url": "https://github.com/lanceCryp/speak_english/issues"
+    "url": "https://github.com/vecora/speak_english/issues"
   },
-  "homepage": "https://github.com/lanceCryp/speak_english#readme",
+  "homepage": "https://github.com/vecora/speak_english#readme",
   "devDependencies": {
     "vitepress": "^1.6.4"
   }

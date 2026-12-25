@@ -10,7 +10,7 @@
     <img src="https://img.shields.io/badge/在线阅读-立即访问-42b883?style=for-the-badge&logo=readthedocs&logoColor=white" alt="在线阅读">
   </a>
   &nbsp;
-  <a href="https://github.com/lanceCryp/speak_english">
+  <a href="https://github.com/vecora/speak_english">
     <img src="https://img.shields.io/badge/源码-GitHub-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub 源码">
   </a>
 </p>
